@@ -2,60 +2,21 @@
 
 > **A small, free, MIT-licensed research prototype for one rule: A CLAIM IS NOT EVIDENCE.** It does not authenticate source claims or provide production security certification.
 
-## 🌐 Dienstleistungen jetzt direkt anfragen
+## Start here: one practical German workbook
 
-**[CERBERRUS144 Services – öffentliche Angebotsseite öffnen](https://faint-cipher-9q5qgja.shipstatic.com/)**
+**Primary offer: CERBERRUS Operational X-Ray — Workflow Workbook (DE), €29 once.**
 
-- **Quellenbasierter Recherche-Brief:** ab 79 € für eine klar abgegrenzte Recherche mit Quellenliste
-- **Büroablauf-Check:** 99 € für 30 Minuten Gespräch und eine kurze Ergebnisnotiz
-- **Kontakt:** [cerberrus144-os@agentmail.to](mailto:cerberrus144-os@agentmail.to)
+For small teams, office administrators and solo self-employed people who want to understand one recurring office process before buying more software or AI. The workbook helps map the current process, compare human/rule/AI options, plan a small measurable pilot and document failure cases.
 
-Die Kontaktseite eröffnet nur eine E-Mail im Mailprogramm des Besuchers; sie nimmt keine Zahlungen an und erzeugt ohne aktives Versenden keine Kundenanfrage. Auftragsannahme erst nach individueller Prüfung und Zustimmung. **Das ist eine veröffentlichte Angebotsseite, kein Beleg für zahlende Kunden.**
+- [See the product, its seven German-language files and the free example](https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/operational-xray-workbook/)
+- [Open the free 10-minute office bottleneck check](https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/operational-xray-workbook/engpass-check/)
+- [Open the Gumroad product and checkout](https://smokycharly.gumroad.com/l/cyrada)
 
-## 🔎 Wir übernehmen konkrete Recherche- und Büroaufgaben
+**One customer path:** useful free check → clear workbook page → Gumroad checkout → digital ZIP delivery.
 
-**Neuer Schwerpunkt: Dienstleistungen statt KI-Produktverkauf.** Wir prüfen einen bestehenden Verwaltungsablauf, dokumentieren konkrete Verbesserungen oder recherchieren ein eng begrenztes Geschäftsthema – ohne neue Software und ohne Zugriff auf vertrauliche Daten.
+**Honest scope:** this is a German-language self-service planning workbook. It is not software implementation, personal consulting, legal/privacy advice, certification, or a promise of time savings or revenue. The public page and product listing do not prove customer demand or completed sales.
 
-- **Büroablauf-Check (99 €):** 30 Minuten persönliches Gespräch über einen Ablauf + kurze umsetzbare Ergebnisnotiz.
-- **Quellenbasierter Recherche-Brief (ab 79 €):** 2–3 Seiten zu einem eng definierten Thema mit prüfbarer Quellenliste.
-
-➡️ **[Leistungen, Grenzen und Ablauf ansehen](SERVICES.md)** · **[Unverbindliche Anfrage an das CERBERRUS144-Postfach](mailto:cerberrus144-os@agentmail.to?subject=Anfrage%20CERBERRUS144%20Dienstleistung)**
-
-Ein Auftrag entsteht erst nach individueller Prüfung, schriftlicher Umfangsbestätigung und Klärung der formalen Voraussetzungen. Keine automatischen Gebühren durch eine Anfrage, keine zugesicherten Umsatzsteigerungen.
-
-### Selbstprüfung und bisherige Materialien
-
-Der [kostenlose KI-Workflow-Selbstcheck](https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/?utm_source=github&utm_medium=readme&utm_campaign=cerberrus_xray_q4_2026#selbstcheck) und das bisherige [29-€-Workbook](https://smokycharly.gumroad.com/l/cyrada?utm_source=github&utm_medium=readme&utm_campaign=cerberrus_xray_q4_2026&utm_content=legacy_workbook) bleiben verfügbar, stehen aber **nicht mehr im Mittelpunkt unseres Dienstleistungsangebots**.
-
-## KI-Agenten und Automatisierung: 8 Kontrollfragen vor dem Einsatz
-
-MCP, n8n, API-Workflows oder autonome Agenten? Prüfe zuerst **Zugriffsrechte, menschliche Verantwortung, sensible Daten, Fehlermodi und Belegbarkeit** – kostenlos, ohne Anmeldung und ohne Upload sensibler Daten.
-
-### 1. Kostenlos beginnen
-
-**Neu – kostenloses 10-Minuten-Arbeitsblatt (DE):** [Einen Büro-Engpass anhand von fünf Fällen messen, direkt online ausfüllen und als PDF speichern](https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/operational-xray-workbook/engpass-check/?utm_source=github_readme&utm_medium=organic&utm_campaign=xray_first_sale_2026). Keine Anmeldung, kein Upload sensibler Kundendaten; keine zertifizierte Prüfung.
-
-[**KI-Workflow-Selbstcheck im Browser öffnen (8 Fragen) →**](https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/?utm_source=github&utm_medium=readme&utm_campaign=cerberrus_xray_q4_2026#selbstcheck)
-
-Die acht Fragen liefern eine erste Orientierung, **keinen** belastbaren Sicherheits- oder Compliance-Nachweis. KI-Risiken und wirtschaftliche Automatisierbarkeit müssen separat geprüft werden.
-
-**Praxisbeispiel für kleine Betreuungsdienste:** [7-Punkte-Checkliste zur Digitalisierung von Büroanfragen (kostenlos)](docs/betreuungsdienst-bueroarbeit-digitalisieren-checkliste.md) – mit konkreten Prüffragen, Datenschutzgrenzen und menschlichen Freigaben; keine echten Patienten- oder Kundendaten.
-
-### 2. Einen konkreten Prozess systematisch bewerten
-
-[**CERBERRUS Operational X-Ray (€29) – Anwendung, kostenloses Beispiel und Kaufoption →**](https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/operational-xray-workbook/?utm_source=github&utm_medium=readme&utm_campaign=operational_xray_de)
-
-Offline-Arbeitsmaterial zur Beschreibung eines wiederkehrenden Prozesses, möglicher Engpässe, Prüfaufwände und Entscheidungskriterien **vor einer KI-Investition**. Digitales Selbstlernprodukt, keine persönliche Beratung. Zusätzliche Steuern werden gegebenenfalls im Gumroad-Checkout angezeigt.
-
-### 3. Persönliche Unterstützung nur bei konkretem Bedarf
-
-[**Projektanfrage bei CERBERRUS144 AI Operations →**](https://baseless-dust-738gwd3.shipstatic.com/?utm_source=github&utm_medium=readme&utm_campaign=cerberrus_inbound_q4_2026)
-
-Für begrenzte Workflow-Analysen, Datenaufgaben oder technische Vorprüfungen. Das Formular ist freiwillig; eine Anfrage ist **keine** Bestellung, Zahlung oder garantierte Projektannahme. Keine automatische Kaltakquise. Persönliche Beratungsangebote sind vom freien MIT-Code und vom €29-Workbook getrennt.
-
-**Status der kommerziellen Angebote:** Öffentliche Links sind keine Belege für Besucher, bezahlte Käufe oder Einsparungen. Wir messen ausschließlich nachprüfbare Ergebnisse.
-
----
+The source code of this repository remains free and MIT-licensed. Commercial workbook sales are separate from the open-source prototype.
 
 > **Security notice (2026-10-11):** This public version does **not** authenticate caller-supplied verifier names or primary-source metadata. A malicious agent can supply fabricated verification information that is not independently checked. Do not use it as a production security, payment, compliance or source-authenticity verifier. **Update 2026-10-11:** The published truth-boundary function now rejects every caller-supplied `VERIFIED` value, including records with fabricated `independent_verifier` labels. This is a fail-closed mitigation, not a trusted source-verification adapter.
 
