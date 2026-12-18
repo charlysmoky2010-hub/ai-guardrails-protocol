@@ -1,6 +1,6 @@
 {
   "schema": "cerberrus144.public_product.v1",
-  "updated_utc": "2026-10-21",
+  "updated_utc": "2026-12-18",
   "source": "seller-authored public product description, not an independently validated review",
   "product": {
     "id": "cerberrus-operational-xray-de-v1",
@@ -35,7 +35,7 @@
       "tax_included": "checkout-dependent"
     },
     "seller_page": "https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/operational-xray-workbook/",
-    "checkout_url": "https://gumroad.com/l/cyrada?utm_source=agent_catalog&utm_medium=public_json&utm_campaign=operational_xray_de",
+    "checkout_url": "https://smokycharly.gumroad.com/l/cyrada?utm_source=agent_catalog&utm_medium=public_json&utm_campaign=operational_xray_first_sale_2026_12",
     "preview": "https://charlysmoky2010-hub.github.io/ai-guardrails-protocol/operational-xray-workbook/#praxisbeispiel"
   },
   "capability": {
