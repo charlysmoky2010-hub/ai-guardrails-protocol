@@ -42,7 +42,7 @@ const extra={agents:'Agentenaktionen benötigen einen getrennten lesenden Nachwe
 form.addEventListener('submit',e=>{e.preventDefault();const use=$('usecase').value,pain=$('bottleneck').value,freq=$('volume').value,goal=$('objective').value,o=data[pain],period=freq==='daily'?'täglich':freq==='weekly'?'wöchentlich':'gelegentlich';
 $('result').hidden=false;$('result-label').textContent='ERSTBEWERTUNG / '+period.toUpperCase();$('result-title').textContent=o.title;$('result-desc').textContent=extra[use]+' Wiederholung: '+period+'. Regelbasierte Orientierung; keine Zertifizierung oder garantierte Ersparnis.';
 const list=$('result-list');list.replaceChildren();o.steps.forEach(s=>{const li=document.createElement('li');li.textContent=s;list.appendChild(li)});
-const body='Guten Tag,\n\nich interessiere mich unverbindlich für den CERBERRUS144 Büroablauf-Check.\nBereich: '+use+'\nProblem: '+o.name+'\nHäufigkeit: '+period+'\nZiel: '+goal+'\n\nBitte vorab Umfang, Termin und Voraussetzungen bestätigen.';
-$('result-contact').href='mailto:cerberrus144-os@agentmail.to?subject='+encodeURIComponent('Inbound CERBERRUS144 | Büroablauf-Check')+'&body='+encodeURIComponent(body);
+$('result-contact').href='operational-xray-workbook/?utm_source=free_diagnostic&utm_medium=owned_site&utm_campaign=operational_xray_first_sale_2026_12';
+$('result-contact').textContent='Passendes Workbook ansehen ↗';
 $('result').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'});});}
 })();
